@@ -979,7 +979,6 @@ class Script(scripts.Script):
                 fn=None,
                 inputs=[out_tags],
                 outputs=[],
-                js=js_replace_prompt_and_scroll,
             )
 
         return [out_tags]
